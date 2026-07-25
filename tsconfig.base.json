@@ -1,0 +1,32 @@
+{
+  "//": "Path: tsconfig.base.json — strict TS baseline (Principle 18). Owner: PLT.",
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["ES2022"],
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+    "noImplicitOverride": true,
+    "noFallthroughCasesInSwitch": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "forceConsistentCasingInFileNames": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "declaration": true,
+    "sourceMap": true,
+    "composite": true,
+    "incremental": true,
+    "baseUrl": ".",
+    "paths": {
+      "@dotstrap/platform-substrate": ["packages/platform-substrate/src/index.ts"],
+      "@dotstrap/observability": ["packages/observability/src/index.ts"],
+      "@dotstrap/logging": ["packages/logging/src/index.ts"],
+      "@dotstrap/feature-flags": ["packages/feature-flags/src/index.ts"],
+      "@dotstrap/contracts-client": ["packages/contracts-client/src/index.ts"]
+    }
+  },
+  "exclude": ["node_modules", "dist", "build", "**/*.test.ts"]
+}

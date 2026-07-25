@@ -1,0 +1,11 @@
+# Path: pnpm-workspace.yaml | Owner: PLT
+# Members align with the approved topology (ADR-003). Flutter + Terraform excluded
+# (own toolchains). Do NOT add members without an architecture note.
+packages:
+  - "packages/*"
+  - "services/core"
+  - "services/ai-gateway"
+  - "services/conversation-engine"
+  - "apps/web"
+  - "contracts"
+  - "design-tokens"

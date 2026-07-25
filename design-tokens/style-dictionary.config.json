@@ -1,0 +1,11 @@
+{
+  "//path": "design-tokens/style-dictionary.config.json",
+  "//purpose": "Compile tokens/ into web (css/ts) + app (dart) outputs.",
+  "//owner": "WEB + APP",
+  "source": ["tokens/**/*.json"],
+  "platforms": {
+    "css": { "transformGroup": "css", "buildPath": "build/css/", "files": [{ "destination": "tokens.css", "format": "css/variables" }] },
+    "ts":  { "transformGroup": "js",  "buildPath": "build/ts/",  "files": [{ "destination": "tokens.ts", "format": "javascript/es6" }] },
+    "dart":{ "transformGroup": "flutter", "buildPath": "build/dart/", "files": [{ "destination": "tokens.dart", "format": "flutter/class.dart" }] }
+  }
+}

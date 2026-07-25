@@ -1,0 +1,10 @@
+# Path: .gitattributes | Owner: PLT
+* text=auto eol=lf
+*.ps1 text eol=crlf
+*.psm1 text eol=crlf
+*.sh text eol=lf
+*.png binary
+*.jpg binary
+*.woff2 binary
+packages/contracts-client/src/generated/** linguist-generated=true
+design-tokens/build/** linguist-generated=true

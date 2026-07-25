@@ -1,0 +1,8 @@
+{
+  "//": "Path: services/ai-gateway/package.json | Owner: AIE",
+  "name": "@dotstrap/ai-gateway",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "//todo": "TODO(AIE): Phase 9. Provider SDK imports allowed ONLY under src/providers/**."
+}

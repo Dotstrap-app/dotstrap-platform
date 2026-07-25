@@ -1,0 +1,6 @@
+{
+  "editor.formatOnSave": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "files.eol": "\n",
+  "todo-tree.general.tags": ["TODO","FIXME","ADR","SECURITY","TENANCY"]
+}

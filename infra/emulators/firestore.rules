@@ -1,0 +1,11 @@
+// Path:    infra/emulators/firestore.rules
+// Purpose: Defense-in-depth tenant rules (H3). NOT the primary control — the
+//          tenant-scoped repository is (Principle 7).
+// Owner:   SEC + PLT
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{db}/documents {
+    // TODO(SEC): enforce workspaceId/regionId scoping. Default deny.
+    match /{document=**} { allow read, write: if false; }
+  }
+}

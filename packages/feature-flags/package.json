@@ -1,0 +1,9 @@
+{
+  "//": "Path: packages/feature-flags/package.json | Owner: PLT",
+  "name": "@dotstrap/feature-flags",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "main": "src/index.ts",
+  "//todo": "TODO(PLT): add deps + build during Phase 1."
+}

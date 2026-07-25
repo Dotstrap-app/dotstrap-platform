@@ -1,0 +1,19 @@
+# Path:  .github/CODEOWNERS
+# Purpose: Route reviews by the Domain Ownership Matrix (Appendix C).
+# Owner:  PLT
+# NOTE:  Replace @dotstrap/<team> placeholders with real GitHub team slugs.
+*                                 @dotstrap/platform
+/docs/architecture/               @dotstrap/architecture-board
+/Dotstrap.md                      @dotstrap/architecture-board
+/contracts/                       @dotstrap/platform @dotstrap/core-domain
+/packages/platform-substrate/     @dotstrap/platform
+/services/core/                   @dotstrap/core-domain
+/services/core/modules/identity/  @dotstrap/identity
+/services/core/modules/audit/     @dotstrap/security
+/services/ai-gateway/             @dotstrap/ai
+/services/conversation-engine/    @dotstrap/ai @dotstrap/security
+/apps/web/                        @dotstrap/marketing-web
+/apps/app/                        @dotstrap/flutter-app
+/infra/                           @dotstrap/platform @dotstrap/sre
+/.github/                         @dotstrap/platform
+/scripts/validate/                @dotstrap/platform @dotstrap/security

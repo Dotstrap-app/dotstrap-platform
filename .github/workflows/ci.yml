@@ -1,0 +1,37 @@
+# Path:    .github/workflows/ci.yml
+# Purpose: Primary CI gate. Runs on every PR. Enforces the quality + guardrail
+#          gates from Execution Plan §10/§11 and §15 (security).
+# Owner:   PLT
+# TODO(PLT): implement job steps as packages gain real code (Phase 1+).
+name: CI
+on:
+  pull_request:
+  push:
+    branches: [main]
+jobs:
+  validate-architecture:
+    name: Architecture guardrails (FROZEN)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      # These scripts fail the build on any architecture violation.
+      - run: node ./scripts/validate/index.mjs
+      # TODO(PLT): boundaries, no-direct-datastore, event-schema, structure.
+  lint:
+    name: Lint + format
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: ./scripts/lint.sh   # TODO(PLT): wire eslint/prettier in Phase 1
+  test:
+    name: Unit + contract + tenant-isolation (H3, required)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: ./scripts/test.sh   # TODO(QA): cross-tenant leak tests are a REQUIRED gate
+  contracts:
+    name: Contract + event-schema compatibility (ADR-007)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node ./scripts/validate/check-event-schemas.mjs

@@ -1,0 +1,25 @@
+{
+  "//path": "contracts/events/envelope.schema.json",
+  "//purpose": "Canonical versioned event envelope (ADR-007 §E.1, G5/G7).",
+  "//owner": "PLT",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.dotstrap.example/events/envelope/1",
+  "title": "DomainEventEnvelope",
+  "type": "object",
+  "required": ["eventId","eventName","eventVersion","occurredAt","regionId","workspaceId","aggregateId","aggregateType","producer","schemaRef","payload"],
+  "properties": {
+    "eventId":       { "type": "string", "description": "UUID; consumer idempotency key" },
+    "eventName":     { "type": "string" },
+    "eventVersion":  { "type": "integer", "minimum": 1 },
+    "occurredAt":    { "type": "string", "format": "date-time" },
+    "regionId":      { "type": "string", "enum": ["in","eu","us"] },
+    "workspaceId":   { "type": "string" },
+    "aggregateId":   { "type": "string", "description": "Pub/Sub ordering key" },
+    "aggregateType": { "type": "string" },
+    "traceId":       { "type": "string" },
+    "producer":      { "type": "string", "description": "service@sha" },
+    "schemaRef":     { "type": "string", "description": "registry://<event>/<version>" },
+    "payload":       { "type": "object" }
+  },
+  "additionalProperties": false
+}

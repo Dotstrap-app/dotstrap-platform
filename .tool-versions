@@ -1,0 +1,6 @@
+# Path:    .tool-versions  (asdf/mise)
+# Purpose: Pin toolchain versions for reproducibility (Principle 18).
+# Owner:   PLT
+nodejs 20.11.0
+pnpm 9.0.0
+# TODO(PLT): pin flutter, terraform, gcloud SDK during Phase 0.

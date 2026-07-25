@@ -1,0 +1,11 @@
+# Path:    apps/app/pubspec.yaml
+# Purpose: Flutter package manifest (skeleton). Owner: APP
+# TODO(APP): add flutter_riverpod, go_router, dio in Phase 2. No screens yet.
+name: dotstrap_app
+description: Dotstrap authenticated application (skeleton).
+publish_to: "none"
+version: 0.0.0
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+  flutter: ">=3.22.0"
+# dependencies: TODO(APP)

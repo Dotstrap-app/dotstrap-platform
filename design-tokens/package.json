@@ -1,0 +1,7 @@
+{
+  "//": "Path: design-tokens/package.json | Owner: WEB+APP",
+  "name": "@dotstrap/design-tokens",
+  "version": "0.0.0",
+  "private": true,
+  "//todo": "TODO(WEB): add style-dictionary build in Phase 2."
+}

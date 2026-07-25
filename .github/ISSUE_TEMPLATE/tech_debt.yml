@@ -1,0 +1,17 @@
+# Path: .github/ISSUE_TEMPLATE/tech_debt.yml | Owner: PLT
+# Purpose: Track deliberate debt per Tech Debt Policy (Exec §18).
+# Rule:    Debt may NOT violate any ADR/Principle/Amendment. Items on the
+#          never-debt list are prohibited.
+name: Tech debt
+description: A deliberate, architecture-compliant shortcut to be repaid.
+labels: [tech-debt]
+body:
+  - type: textarea
+    id: reason
+    attributes: { label: Reason for the shortcut }
+  - type: textarea
+    id: target
+    attributes: { label: Correct target state }
+  - type: input
+    id: milestone
+    attributes: { label: Remediation milestone (M0–M7) }

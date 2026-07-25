@@ -1,0 +1,3 @@
+# Path: infra/envs/in/backend.tf.example | Owner: PLT
+# Copy to backend.tf and configure remote state (GCS). Never commit real state.
+# TODO(PLT): set bucket + prefix for 'in'.

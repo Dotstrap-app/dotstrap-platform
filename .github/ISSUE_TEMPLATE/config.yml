@@ -1,0 +1,6 @@
+# Path: .github/ISSUE_TEMPLATE/config.yml | Owner: PLT
+blank_issues_enabled: false
+contact_links:
+  - name: Architecture question
+    url: https://example.invalid/architecture
+    about: Architecture is FROZEN. Changes require an ADR via the Governance Board.

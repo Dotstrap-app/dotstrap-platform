@@ -1,0 +1,22 @@
+{
+  "//path": "services/ai-gateway/src/allowlist/allowlist.schema.json",
+  "//purpose": "Schema for the per-region provider allowlist (ADR-004).",
+  "//owner": "AIE + SEC",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": ["regionId","provider","endpointRegion","capabilities","retentionMode","enabled","version"],
+    "properties": {
+      "regionId": { "type": "string", "enum": ["in","eu","us"] },
+      "provider": { "type": "string" },
+      "endpointRegion": { "type": "string" },
+      "capabilities": { "type": "array", "items": { "type": "string" } },
+      "retentionMode": { "type": "string", "enum": ["zero","limited"] },
+      "dpaReference": { "type": "string" },
+      "enabled": { "type": "boolean" },
+      "version": { "type": "integer" }
+    }
+  },
+  "//todo": "TODO(AIE): a region with no enabled provider CANNOT serve inference."
+}

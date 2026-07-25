@@ -1,0 +1,8 @@
+{
+  "//": "Path: services/conversation-engine/package.json | Owner: AIE+SEC",
+  "name": "@dotstrap/conversation-engine",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "//todo": "TODO(AIE): Phase 8. Abuse controls are LAUNCH-BLOCKING (ADR-005)."
+}

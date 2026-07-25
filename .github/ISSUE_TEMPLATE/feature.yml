@@ -1,0 +1,16 @@
+# Path: .github/ISSUE_TEMPLATE/feature.yml | Owner: PLT
+name: Feature / task
+description: Implementation work within the approved architecture.
+labels: [feature]
+body:
+  - type: input
+    id: phase
+    attributes: { label: Execution phase, description: See docs/execution/phases.md }
+  - type: dropdown
+    id: module
+    attributes:
+      label: Owning module (Appendix C)
+      options: [identity, organization, workspace, profile, skill, conversation, workitem, task, notification, analytics, search-indexer, integration, billing, audit, ai-gateway, conversation-engine, web, app, platform, infra]
+  - type: textarea
+    id: acceptance
+    attributes: { label: Acceptance criteria }

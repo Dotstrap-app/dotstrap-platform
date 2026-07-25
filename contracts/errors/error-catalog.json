@@ -1,0 +1,20 @@
+{
+  "//path": "contracts/errors/error-catalog.json",
+  "//purpose": "Machine-readable Error Catalog (Appendix F). Single source of truth for error codes used across services + clients.",
+  "//owner": "PLT",
+  "//todo": "TODO(PLT): keep in sync with docs/architecture/appendices.md Appendix F.",
+  "errors": [
+    { "code": "DS-AUTH-001", "category": "Auth", "http": 401, "meaning": "Invalid/expired token" },
+    { "code": "DS-AUTH-002", "category": "Auth", "http": 403, "meaning": "Insufficient permission" },
+    { "code": "DS-TEN-001",  "category": "Tenancy", "http": 403, "meaning": "Cross-tenant access denied" },
+    { "code": "DS-REGION-001","category": "Routing", "http": 409, "meaning": "Region mismatch" },
+    { "code": "DS-AI-001",   "category": "AI", "http": 429, "meaning": "AI budget exceeded (ADR-005)" },
+    { "code": "DS-AI-002",   "category": "AI", "http": 503, "meaning": "No permitted provider in region (ADR-004)" },
+    { "code": "DS-AI-003",   "category": "AI", "http": 402, "meaning": "Cost breaker tripped" },
+    { "code": "DS-ABUSE-001","category": "Abuse", "http": 429, "meaning": "Rate limit exceeded" },
+    { "code": "DS-ABUSE-002","category": "Abuse", "http": 200, "meaning": "Bot challenge required" },
+    { "code": "DS-VAL-001",  "category": "Validation", "http": 400, "meaning": "Payload failed schema" },
+    { "code": "DS-EVT-001",  "category": "Events", "http": 500, "meaning": "Outbox publish failed (internal)" },
+    { "code": "DS-RATE-001", "category": "Quota", "http": 429, "meaning": "Plan quota exceeded" }
+  ]
+}

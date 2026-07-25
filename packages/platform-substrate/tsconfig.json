@@ -1,0 +1,6 @@
+{
+  "//": "Path: packages/platform-substrate/tsconfig.json",
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": { "outDir": "dist", "rootDir": "src" },
+  "include": ["src"]
+}

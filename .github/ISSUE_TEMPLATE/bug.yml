@@ -1,0 +1,14 @@
+# Path: .github/ISSUE_TEMPLATE/bug.yml | Owner: QA
+name: Bug
+description: Something violates expected behavior (not architecture).
+labels: [bug]
+body:
+  - type: textarea
+    id: expected
+    attributes: { label: Expected }
+  - type: textarea
+    id: actual
+    attributes: { label: Actual }
+  - type: input
+    id: error-code
+    attributes: { label: Error code (Appendix F, if any) }

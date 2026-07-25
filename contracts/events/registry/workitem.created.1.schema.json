@@ -1,0 +1,16 @@
+{
+  "//path": "contracts/events/registry/workitem.created.1.schema.json",
+  "//purpose": "PLACEHOLDER payload schema for WorkItemCreated v1 (Appendix E).",
+  "//owner": "CORE (Work Item module)",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "registry://workitem.created/1",
+  "title": "WorkItemCreated.v1.payload",
+  "type": "object",
+  "required": ["workItemId","workspaceId"],
+  "properties": {
+    "workItemId": { "type": "string" },
+    "workspaceId": { "type": "string" }
+  },
+  "//todo": "TODO(CORE): complete payload per Work Item aggregate (Phase 11).",
+  "additionalProperties": true
+}

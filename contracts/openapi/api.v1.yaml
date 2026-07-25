@@ -1,0 +1,14 @@
+# Path:    contracts/openapi/api.v1.yaml
+# Purpose: Root OpenAPI 3.1 document for the public/authenticated API (v1).
+# Owner:   PLT + CORE
+# TODO(CORE): add paths per module. API versioning per Diagrams §9.3.
+openapi: "3.1.0"
+info:
+  title: Dotstrap API
+  version: "1.0.0"
+  description: "TODO: north-south contract. Frozen architecture — additive changes only."
+servers:
+  - url: https://api.dotstrap.example/v1
+paths: {}   # TODO(CORE): populate per bounded context
+components:
+  schemas: {}  # TODO: reference shared schemas

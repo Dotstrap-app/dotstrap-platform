@@ -1,0 +1,9 @@
+{
+  "//": "Path: packages/platform-substrate/package.json | Owner: PLT",
+  "name": "@dotstrap/platform-substrate",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "main": "src/index.ts",
+  "//todo": "TODO(PLT): add deps + build during Phase 1."
+}

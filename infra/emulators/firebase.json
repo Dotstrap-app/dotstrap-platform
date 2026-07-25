@@ -1,0 +1,12 @@
+{
+  "//path": "infra/emulators/firebase.json",
+  "//purpose": "Local emulator suite config (Auth, Firestore, Pub/Sub).",
+  "//owner": "PLT",
+  "emulators": {
+    "auth":      { "port": 9099 },
+    "firestore": { "port": 8080 },
+    "pubsub":    { "port": 8085 },
+    "ui":        { "enabled": true }
+  },
+  "//todo": "TODO(PLT): reference firestore.rules + seed in Phase 1."
+}

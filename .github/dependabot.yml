@@ -1,0 +1,17 @@
+# Path:    .github/dependabot.yml
+# Purpose: Automated, pinned dependency updates (Exec §18 / Ch.20.13).
+# Owner:   PLT
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: "/"
+    schedule: { interval: weekly }
+  - package-ecosystem: pub
+    directory: "/apps/app"
+    schedule: { interval: weekly }
+  - package-ecosystem: terraform
+    directory: "/infra"
+    schedule: { interval: weekly }
+  - package-ecosystem: github-actions
+    directory: "/"
+    schedule: { interval: weekly }

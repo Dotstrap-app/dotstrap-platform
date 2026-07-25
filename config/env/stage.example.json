@@ -1,0 +1,9 @@
+{
+  "//path": "config/env/stage.example.json",
+  "//purpose": "Non-secret config template for 'stage'. Copy + fill; secrets stay in Secret Manager.",
+  "//owner": "PLT + SEC",
+  "environment": "stage",
+  "regions": ["eu"],
+  "globalProject": "dotstrap-stage-global",
+  "//todo": "TODO(PLT): expand per environment. Add regions [in,us] as they onboard."
+}

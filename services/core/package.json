@@ -1,0 +1,8 @@
+{
+  "//": "Path: services/core/package.json | Owner: CORE",
+  "name": "@dotstrap/core",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "//todo": "TODO(CORE): add server bootstrap (Cloud Run) in Phase 1 — NO business logic in skeleton."
+}

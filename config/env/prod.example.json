@@ -1,0 +1,9 @@
+{
+  "//path": "config/env/prod.example.json",
+  "//purpose": "Non-secret config template for 'prod'. Copy + fill; secrets stay in Secret Manager.",
+  "//owner": "PLT + SEC",
+  "environment": "prod",
+  "regions": ["eu"],
+  "globalProject": "dotstrap-prod-global",
+  "//todo": "TODO(PLT): expand per environment. Add regions [in,us] as they onboard."
+}

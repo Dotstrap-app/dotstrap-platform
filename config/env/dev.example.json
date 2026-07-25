@@ -1,0 +1,9 @@
+{
+  "//path": "config/env/dev.example.json",
+  "//purpose": "Non-secret config template for 'dev'. Copy + fill; secrets stay in Secret Manager.",
+  "//owner": "PLT + SEC",
+  "environment": "dev",
+  "regions": ["eu"],
+  "globalProject": "dotstrap-dev-global",
+  "//todo": "TODO(PLT): expand per environment. Add regions [in,us] as they onboard."
+}

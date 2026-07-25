@@ -1,0 +1,24 @@
+{
+  "//path": "package.json — pnpm workspace root. Owner: PLT.",
+  "//note": "Orchestrates TS/JS. Dart + Terraform use their own toolchains via /scripts.",
+  "name": "dotstrap",
+  "private": true,
+  "version": "0.0.0",
+  "description": "Dotstrap monorepo — AI-native Business Front Desk. Engineering skeleton.",
+  "license": "UNLICENSED",
+  "packageManager": "pnpm@9.0.0",
+  "engines": { "node": ">=20.11.0", "pnpm": ">=9.0.0" },
+  "scripts": {
+    "bootstrap": "node ./scripts/lib/run.mjs bootstrap",
+    "setup": "node ./scripts/lib/run.mjs setup",
+    "doctor": "node ./scripts/lib/run.mjs doctor",
+    "lint": "node ./scripts/lib/run.mjs lint",
+    "test": "node ./scripts/lib/run.mjs test",
+    "dev": "node ./scripts/lib/run.mjs dev",
+    "release": "node ./scripts/lib/run.mjs release",
+    "validate:architecture": "node ./scripts/validate/index.mjs"
+  },
+  "devDependencies": {
+    "//": "TODO(PLT): pin eslint, typescript, vitest, prettier in Phase 1."
+  }
+}

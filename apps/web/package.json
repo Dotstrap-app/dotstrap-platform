@@ -1,0 +1,7 @@
+{
+  "//": "Path: apps/web/package.json | Owner: WEB",
+  "name": "@dotstrap/web",
+  "version": "0.0.0",
+  "private": true,
+  "//todo": "TODO(WEB): add Next.js 15 + React + Tailwind + shadcn in Phase 2. NO screens in skeleton."
+}

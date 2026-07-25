@@ -1,0 +1,7 @@
+{
+  "//": "Path: contracts/package.json — versioned contract artifacts. Owner: PLT+CORE.",
+  "name": "@dotstrap/contracts",
+  "version": "0.0.0",
+  "private": true,
+  "//todo": "TODO(PLT): add openapi lint + schema validation scripts in Phase 1."
+}
