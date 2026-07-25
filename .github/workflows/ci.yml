@@ -13,7 +13,7 @@ jobs:
     name: Architecture guardrails (FROZEN)
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       # These scripts fail the build on any architecture violation.
       - run: node ./scripts/validate/index.mjs
       # TODO(PLT): boundaries, no-direct-datastore, event-schema, structure.
@@ -21,17 +21,17 @@ jobs:
     name: Lint + format
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - run: ./scripts/lint.sh   # TODO(PLT): wire eslint/prettier in Phase 1
   test:
     name: Unit + contract + tenant-isolation (H3, required)
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - run: ./scripts/test.sh   # TODO(QA): cross-tenant leak tests are a REQUIRED gate
   contracts:
     name: Contract + event-schema compatibility (ADR-007)
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - run: node ./scripts/validate/check-event-schemas.mjs

@@ -19,7 +19,7 @@ jobs:
   deploy:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       # TODO(SRE): build container, push, deploy to Cloud Run in the chosen
       #            region, canary, then promote. min-instances>=1 for
       #            ai-gateway + conversation-engine (G8). Rollback on SLO breach.
