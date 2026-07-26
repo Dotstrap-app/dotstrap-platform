@@ -21,13 +21,28 @@ Do not store project state here — workflows only.
 5. **STATUS** — confirm current health and blockers.
 6. **HISTORY (latest 1–3 entries)** — reconstruct recent narrative.
 7. **ROADMAP** — what's next.
-8. **On demand** — DECISIONS, ISSUE_TRACKER, TEST_PLAN, RISK_REGISTER,
-   LESSONS_LEARNED as the task requires.
+8. **Relevant Architecture** (`docs/architecture/`) — only the ADRs/sections
+   that bear on today's task.
+9. **Relevant Execution** (`docs/execution/`) — only the phase/module section
+   that bears on today's task.
+10. **Relevant Engineering Standards** (`docs/engineering/`) — only the
+    standards documents that bear on today's task (e.g. building auth? read
+    SECURITY.md; building offline sync in the app? read CLIENT_STANDARDS.md).
+    See `docs/engineering/README.md` for its own task→document map.
+11. **On demand** — DECISIONS, ISSUE_TRACKER, TEST_PLAN, RISK_REGISTER,
+    LESSONS_LEARNED as the task requires.
 
 **Why the order is fixed:** MEMORY before AI_HANDOFF guarantees you know the
 constraints before you act on a resume point. HANDOFF before HISTORY saves
-context — the baton already distills the salient thread. Reversing any step
-risks acting unsafely or wasting the context window.
+context — the baton already distills the salient thread. Architecture and
+Execution come before Engineering Standards because the standards apply *the
+rules of the frozen design*, not the other way around. Standards come last,
+immediately before implementation, so they are read fresh — not from memory —
+for the specific task at hand. Reversing any step risks acting unsafely or
+wasting the context window.
+**Why "relevant" and not "all":** reading every engineering standard for every
+task would make the workflow heavier than EKOS itself. Scope reading to the
+area being touched — the same discipline AI_HANDOFF's guardrails already model.
 
 ## Engineer Startup Workflow (minute-by-minute)
 - **0–5 min** — README: understand the doc system.
@@ -37,25 +52,30 @@ risks acting unsafely or wasting the context window.
 - **35–45 min** — latest HISTORY + AI_HANDOFF: what just happened.
 - **45–55 min** — ISSUE_TRACKER + RISK_REGISTER: choose a task aligned to
   priorities.
-- **55+ min** — open `docs/architecture/` + `docs/execution/` for the chosen
-  area, then start coding.
+- **55+ min** — open the relevant `docs/architecture/` section, the relevant
+  `docs/execution/` phase, and the relevant `docs/engineering/` standards for
+  the chosen area, then start coding.
 
 ---
 
 ## Session Lifecycle
 ```
-Start → Read docs → Understand → Plan → Implement → Test → Update docs (DIA) → Commit → Done
+Start → Read docs → Understand → Plan → Relevant Architecture/Execution/
+Engineering Standards → Implement → Test → Update docs (DIA) → Commit → Done
 ```
 1. **Start** — open AI_HANDOFF; note the declared next action.
 2. **Read docs** — follow the startup workflow above (as needed for the task).
 3. **Understand** — restate the goal in one sentence; confirm it matches
    ROADMAP priorities.
-4. **Plan** — list the concrete steps; identify likely doc impacts up front.
-5. **Implement** — write code within frozen architecture; obey MEMORY rules.
+4. **Plan** — list the concrete steps; identify likely doc impacts up front,
+   including which `docs/engineering/` standards apply.
+5. **Implement** — write code within frozen architecture, following the
+   relevant engineering standards; obey MEMORY rules.
 6. **Test** — per TEST_PLAN; add a regression test for any bug fixed.
 7. **Update docs (DIA)** — run the GOVERNANCE DIA checklist. Always append
    HISTORY and append a new AI_HANDOFF session block; update the rest
-   conditionally.
+   conditionally (including `docs/engineering/<area>` if a standard changed —
+   DIA item 13).
 8. **Commit** — Conventional Commits (see MEMORY "Commit Style").
 9. **Done** — AI_HANDOFF now points cleanly at the next action.
 

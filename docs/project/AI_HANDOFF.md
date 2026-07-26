@@ -101,5 +101,39 @@ native `scaffold.ps1` twin for Windows?
 - Do NOT edit frozen `docs/architecture/` or `docs/execution/`.
 **References** HISTORY Session 6; DECISIONS D-005; LESSONS_LEARNED LL-001/LL-002.
 
+## Session 007 — 2026-07-26
+- By: AI-assisted
+- One-line state: Engineering Readiness Review complete; docs/engineering/
+  standards package designed (11 docs) and its generator created; EKOS
+  untouched structurally.
+**Objective** Determine engineering-standards gaps before Phase 0 and land
+them without redesigning EKOS.
+**Completed** Two-phase review (Engineering Readiness + EKOS Integration);
+adopted consolidation to ~11 standards docs with EKOS-style metadata headers;
+D-006 recorded; `scaffold-project-docs.sh` v2.2 references the new package
+additively (README/GOVERNANCE/PLAYBOOK/MEMORY/DOCUMENTATION_MATRIX); created
+`scaffold-engineering-docs.sh`.
+**Current thinking** EKOS remains the process/knowledge layer;
+`docs/engineering/` is the technical-standards layer. Keeping them separate
+preserves Law 1 (SSOT) and matches the same separation already used for
+architecture/execution/project.
+**Remaining work** Neither generator has been *run* yet — `docs/project/` and
+`docs/engineering/` do not exist on disk. No product code written.
+**Open questions** Pin the unit-test framework (Vitest?) — ISS-002. Which of
+the Top 20 gaps (CI/CD, secrets scanning, observability, tenant-isolation
+test) start in parallel with the very first platform-substrate commit?
+**Next exact task** Run `./scaffold-project-docs.sh` and
+`./scaffold-engineering-docs.sh`, then begin **Phase 0** with CI/CD, secrets
+scanning, observability, and the tenant-isolation test wired in from the first
+commit — per the Engineering Readiness Review's Go/No-Go conditions.
+**Guardrails**
+- Do NOT call any AI SDK outside `services/ai-gateway`.
+- Do NOT deploy `conversation-engine` publicly until abuse controls are built
+  and load-tested (RISK_REGISTER R-003).
+- Do NOT edit frozen `docs/architecture/` or `docs/execution/`.
+- Do NOT expand `docs/engineering/` back out to 20+ narrow files — the
+  consolidation to ~11 was a deliberate, reviewed decision (D-006).
+**References** HISTORY Session 7; DECISIONS D-006.
+
 ---
-_Append the next session as `## Session 007 — ...` below. Never edit blocks above._
+_Append the next session as `## Session 008 — ...` below. Never edit blocks above._

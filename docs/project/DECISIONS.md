@@ -125,4 +125,43 @@ journal); the doc count rises to 15; the matrix and GOVERNANCE lifecycle must be
 kept in sync (DIA item 12).
 
 ---
+
+### D-006 — Add docs/engineering/ as a separate technical standards package
+- Date: 2026-07-26
+- Status: Accepted
+- Related ADR: (process decision; extends ADR-004/005 with concrete standards)
+
+**Context** An Engineering Readiness Review (Phase A) found EKOS mature at
+process/knowledge management but silent on concrete, checklist-grade technical
+standards (security, APIs, observability, testing enforcement, client
+offline/sync, AI safety). The review (Phase B) asked where such standards
+should live without redesigning EKOS.
+**Decision** Add a new sibling top-level folder `docs/engineering/` (generated
+by `scaffold-engineering-docs.sh`, same idempotent generator pattern as EKOS),
+holding ~11 **consolidated** standards documents (not 20+) each carrying the
+same metadata discipline as EKOS (Purpose/Owner/Applies To/When To
+Read/When To Update/Related ADRs/Related Standards/Review Frequency). Extend
+the AI/engineer startup workflow with one new step, **"Relevant Engineering
+Standards"**, between Execution and Implementation. Add one DIA row (#13) for
+when implementation changes a standard.
+**Reasoning** EKOS governs *how work and knowledge flow*; engineering
+standards govern *how software must be built* — a different responsibility,
+so a new folder (not a 16th EKOS document) respects Law 1. Consolidating
+~20 narrow topics into ~11 comprehensive documents keeps the package
+maintainable at startup scale while covering the same ground. Reading only
+the *relevant* standard per task (not the whole package) keeps the workflow as
+lightweight as the rest of EKOS.
+**Alternatives Considered** Fold standards into MEMORY (rejected: MEMORY is a
+short distilled-rules file, not a checklist library — would bloat past its
+purpose); one standard per narrow topic, ~20+ files (rejected: too much
+maintenance overhead for current team size); put standards inside
+`docs/project/` (rejected: mixes the knowledge-operating-system responsibility
+with the technical-standards responsibility).
+**Consequences** A new generator script (`scaffold-engineering-docs.sh`) must
+be created and kept idempotent/non-destructive like `scaffold.sh` and
+`scaffold-project-docs.sh`. GOVERNANCE, DEVELOPMENT_PLAYBOOK, README, MEMORY,
+and DOCUMENTATION_MATRIX each needed a small, additive update (no
+restructuring) to reference the new package.
+
+---
 _Append new entries below. Never renumber or edit existing IDs._
