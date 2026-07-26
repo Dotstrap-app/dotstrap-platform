@@ -83,7 +83,10 @@ conversations into structured Work Items. Full picture: `Dotstrap.md`,
 2. Prefer **generator scripts** over bulk direct file creation (LL-002).
 3. Obey GOVERNANCE; run the DIA checklist every session.
 4. Never invent a 4th deployable/15th module/new tech without flagging an ADR.
-5. End every session: append HISTORY and append a new AI_HANDOFF block.
+5. Before implementing, read the relevant `docs/engineering/` standards for
+   the area touched (see DEVELOPMENT_PLAYBOOK "Relevant Engineering
+   Standards") — don't guess at security/testing/observability conventions.
+6. End every session: append HISTORY and append a new AI_HANDOFF block.
 
 ## Known Assumptions
 - MVP launches single-region first (`eu` default in `.env.example`); multi-
